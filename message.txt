@@ -1,1 +1,2 @@
 Welcome to my git and git hub practical
+This portfolio demonstrates my Git and GitHub learning
